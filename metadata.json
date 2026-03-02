@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Editor Pro",
+  "description": "An advanced photo editing application powered by React and Gemini AI. Upload your images and use a variety of tools including cropping, adjustments, text overlays, and AI-powered magic edits to transform your photos.",
+  "requestFramePermissions": []
+}
